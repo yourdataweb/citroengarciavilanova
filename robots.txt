@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://citroengarciavilanova.vilanovailageltru.info/sitemap.xml
+Sitemap: https://citroen-garcia-vilanova.vilanovailageltru.info/sitemap.xml

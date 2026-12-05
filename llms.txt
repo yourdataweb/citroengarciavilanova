@@ -1,10 +1,10 @@
 # CITROËN GARCIA VILANOVA
 
-> Concessionari a Ronda d'Europa, 21, Vilanova i la Geltrú. CITROËN GARCIA VILANOVA, amb atenció directa i telèfon de contacte.
+> Concessionari a Ronda d'Europa, 21, , Vilanova i la Geltrú. CITROËN GARCIA VILANOVA, amb atenció directa i telèfon de contacte.
 
 Concessionari · Vilanova i la Geltrú.
 
-CITROËN GARCIA VILANOVA és concessionari a Ronda d'Europa, 21, a Vilanova i la Geltrú.
+CITROËN GARCIA VILANOVA és concessionari a Ronda d'Europa, 21, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -46,11 +46,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://citroengarciavilanova.vilanovailageltru.info/) — default
-- [Español](https://citroengarciavilanova.vilanovailageltru.info/es/)
-- [English](https://citroengarciavilanova.vilanovailageltru.info/en/)
+- [Català](https://citroen-garcia-vilanova.vilanovailageltru.info/) — default
+- [Español](https://citroen-garcia-vilanova.vilanovailageltru.info/es/)
+- [English](https://citroen-garcia-vilanova.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://citroengarciavilanova.vilanovailageltru.info
-- Sitemap: https://citroengarciavilanova.vilanovailageltru.info/sitemap.xml
+- Home: https://citroen-garcia-vilanova.vilanovailageltru.info
+- Sitemap: https://citroen-garcia-vilanova.vilanovailageltru.info/sitemap.xml
